@@ -204,7 +204,7 @@ const fetchProjects = async () => {
           phone: "+91 8590206267",
           location: "India",
           linkedin: "https://linkedin.com/in/dileepkrishna-t",
-          description: "I'm a BCA student and aspiring MEARN Stack Developer. I enjoy building modern, responsive web applications and learning new technologies.",
+          description: "BCA graduate and MERN Stack developer who loves creating clean, responsive, and user-friendly web apps while exploring new technologies.",
           degree: "BCA",
           profileImage: ""
         });
@@ -491,7 +491,7 @@ const fetchProjects = async () => {
                 {userData.title}
               </h2>
               <p className="lead mb-4 text-light animate-slide-up" style={{ animationDelay: '0.6s' }}>
-                {description || "No description available."}
+                {description || "Motivated MEARN Developer"}
               </p>
 
             
@@ -619,12 +619,12 @@ const fetchProjects = async () => {
 
               <p className="text-light mb-4 about-description">
                 I specialize in building modern full-stack web applications using{" "}
-                <span className="text-info fw-bold tech-highlight">React, Node.js, Express, Angular and MongoDB</span>.
+                <span className="text-info fw-bold tech-highlight">React, JavaScript,Node.js, Express, Angular and MongoDB</span>.
                 I enjoy turning complex problems into simple, elegant solutions.
               </p>
 
               <div className="d-flex flex-wrap gap-2 mb-4 about-tech">
-                {['React', 'Node.js', 'Express', 'MongoDB', 'JavaScript', 'Bootstrap', 'Angular'].map((tech, index) => (
+                {['React','JavaScript', 'Node.js', 'Express', 'MongoDB', 'JavaScript', 'Bootstrap', 'Angular'].map((tech, index) => (
                   <span key={index} className="badge bg-info bg-opacity-10 border border-info text-info px-3 py-2 tech-badge">
                     <i className="bi bi-check-circle me-2"></i>
                     {tech}

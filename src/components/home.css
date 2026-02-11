@@ -65,13 +65,14 @@
       transform: translateY(-12px) rotate(-2deg); 
     }
   }
-
-  @media (max-width: 768px) {
-    .robot-container {
-      bottom: -440px;
-      right: 20px;
-    }
+@media (max-width: 768px) {
+  .robot-container {
+    bottom: -670px;
+    right: 10px;
+    transform: scale(0.7);
   }
+}
+
 
 
 
